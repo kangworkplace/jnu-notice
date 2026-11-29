@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T20:45:43+09:00",
+ "updated_at": "2026-11-30T05:19:50+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -9,10 +9,49 @@
  ],
  "items": [
   {
+   "title": "[전남광주 청년정책 헛돈다] 학벌따라 혜택 딴판",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrdmZHdFdYODM3WVhMRkNsNkFxYnYtZUpKR0J4UEJSNlFJZVhnLVg4WVVFWHN4VGM4SzlMSVEtQkRqWWo0SXU0Mlh5UW5yTGk2VThaX0l6Y2dGTm8tbV8yNDRDZlMzaWhIdUE?oc=5",
+   "source": "광주드림",
+   "published": "2026-11-30T00:10+09:00",
+   "tags": []
+  },
+  {
+   "title": "KB금융 이재근의 ‘희망 사다리ʼ…2000억 청년 창업 지원 [금융지주 사내벤처 생존기]",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40cjdHdkV6YlBER0c0cERrTWhxNUw5OUtqdmJWdTYzbUF2a3JfaVlyVkdPZFFxb2JyZWFmWUNRenRQR0Ezd3IzTHRqSjJOVVd6WFhyUktkR0JySFp5UFZDQ1BmNUc0eWYtMXd4MVFScXFlTjM5SEhxN2xkcXo?oc=5",
+   "source": "한국금융신문",
+   "published": "2026-11-30T00:00+09:00",
+   "tags": []
+  },
+  {
+   "title": "李대통령 \"정년 연장 필요…청년·비정규직은 혜택 없어 조정 필요\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycXRsUWVIVnI2X0hsSk1LQVVWOFRMVldSUW1mQjEtX3k5VGhGRXZZTF9JNnBRdGw5Vk04ZXllWk1ZRVpMSmFxTm90b0x5a1BuWXpNS1dDNGpvSWM?oc=5",
+   "source": "뉴스1",
+   "published": "2026-11-29T18:09+09:00",
+   "tags": []
+  },
+  {
    "title": "[한입신문 장학브리핑] 12월 첫째 주.. 외대 겨울근로 2일 마감, 세아해암장학금 대학별 추천 접수",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwZUtaZ0ZISHptcU03VXRsVlJIM0tydm44eHJtSzVkUGxvYUNfQzRkYkU4d2w1TkNudUpxdmhteW5Nc1hSbFdmUjRsU2J3VUpLR3NvcWZvVWNQOWVDLVlPTldSLTdNZmFkcnc?oc=5",
    "source": "한입신문",
    "published": "2026-11-29T15:54+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "한국장학재단, 2027 국가장학금 접수",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tTnB2WDNTMGJfRlNnUHBlTzNaVEQ0S1ZSa2JOcWh6eTFTOW5BY1N1UzVDV2I0WlNScXJnTGQ5ZkE3UFNRYW0tT3EwLXZRMU0tbzROV2oxaGZFdWl0TXBPek1DelpLU2szdkE?oc=5",
+   "source": "뉴스앤넷",
+   "published": "2026-11-29T14:49+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "광명시인재육성재단, 대학생 193명에 장학금 지원...미래 향한 도전 응원",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03ZkJ5aENzck12SlpNbmc4dER2eWFHY3hSS1QyTzFuOWxhclJOUDkzSzhhaGJDUkp1dFNaSDdGc3ZmeG9PSEFteERzRGRxS1NiaFM4SXlPS25oMVFqeGJWd1psVjBKb0w30gFsQVVfeXFMTlgzY2t0YU9FbTVQS0RjN0dtc1BsREdxMXYweVhHRE1YdnlLUXQ5WlV3cXZFc0pNUjZmejNVQjdkZ1dpODM3QkR2Q0xOQW1TMWctYTVOR3pEU09tYkNmNlYzdmFPWjJMa3VKNG9i?oc=5",
+   "source": "광명일보",
+   "published": "2026-11-29T13:27+09:00",
    "tags": [
     "장학금"
    ]
@@ -44,9 +83,9 @@
   },
   {
    "title": "익산 청년정책의 조건: 지원금이 아닌 정착 경로를 설계한 도시",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0X3M4Y1NVVktTMXNMbzF2LXFEbE0ybjdxSWJzUHY2S1RzRE5GcUJ5WUltWHRLbnJheG5xZUN1bFhEM2pNempBdGo1SEdYRW1YX1JR?oc=5",
-   "source": "유스연합",
-   "published": "2026-11-27T21:37+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TYkRtMC1oMU1MQUNpUzJCM2dTMnRQb3ZsNHNxakZNaHBLYWt0WFczWWE2RGJjTnNfdThOZTdDSGVmYWlnWlZnbWxROVc4dUNoclN3?oc=5",
+   "source": "패트론타임스",
+   "published": "2026-11-27T21:39+09:00",
    "tags": [
     "지원금"
    ]
@@ -664,47 +703,6 @@
    "tags": [
     "제주",
     "모집"
-   ]
-  },
-  {
-   "title": "2027학년도 1학기 국가장학금 신청 시작-내년 1월 7일까지",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vYlJlbGdTVlJvNzU1Q29jdm9iQ3cyZ29oTWM0ZFlIdnZJQVVtZ0J3SXZCLUdKeTBzYnpVekIxSVdITWQ3bTRKdE1aN1dXeDRsSWlZdzgwd09mdEtHS01XLXFEaE44dU4zTHcxZGFB?oc=5",
-   "source": "미디어파인",
-   "published": "2026-11-24T11:10+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "LH·한국증권금융 꿈나눔재단, 자립준비청년 주거안정 지원",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mRWV5dUU2R3VRb3Z2SEc0aFlNWWNxOXlOM2kteGVVM20tblVDaDRpUWFEaGVqMnRPVDg5UkZoNU9nRlRrSWlCdmpjZlREb29xZTBCdGJ0RS11Skt6RnA3WlJDRk9jekh0cmfSAW5BVV95cUxOdzN5NnI5SndLTlFQUW9UTlFwb1EyTU5UaUp0dDRmd3JEdVJMYTFpcXh6XzdiLXBpSDBTTlFvM3VHbHJfNGhBYjBrYjk5QnBJS092ZVFjSnVROVhNb2VwWXluaWZ1bThOU2NuczVpZw?oc=5",
-   "source": "퍼블릭타임스",
-   "published": "2026-11-24T11:06+09:00",
-   "tags": []
-  },
-  {
-   "title": "(재)음성군장학회, 우수 학생 장학금 지원",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IZXJPWlAxRXlPOGoyRlhGWHRReGJiblFQay16YXRPSjd4cm1GZ1cyYV9OZTF4eVQxbjVfQnJQWEU4bDFzTUxxZWlfQ09VOExiaVdzWVM5VVltMzdTcXpTRGhfTEROZGMyRENPbA?oc=5",
-   "source": "K-Life TV",
-   "published": "2026-11-24T10:43+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "LH, 한국증권금융과 자립준비청년·가정 밖 청소년 지원 확대",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iZDlHbkI1amlyNzlkcExxdHNLQVowaWo0eWhOVVRORzQzc0hIc25tVDd0WFVYRXBaTWpkYkpFZXlGdzZVWnRBYnBTMEl5NHZ4dWhv0gFTQVVfeXFMT2JkOUduQjVqaXI3OWRwTHF0c0tBWjBpajR5aE5VVE5HNDNzSEhzbm1UN3RYVVhFcFpNamRiSkVleUZ3NlVadEFicFMwSXk0dnh1aG8?oc=5",
-   "source": "KPI뉴스",
-   "published": "2026-11-24T10:42+09:00",
-   "tags": []
-  },
-  {
-   "title": "국가장학금 문턱 낮췄다…대학생 지원 대상 확대 > 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uMnB1UnBja2huWWZsQXU5NkRsWmp6b081SWhTSll1cmlvRXNWSlJnLXFER2JtNmt3OVh5clVKQUVfUFlpbkdaMDZBQUlaM0ttQ01rOUNzRmZaLTRLaWJDSXpQU2Q5WEpMZFE2Vw?oc=5",
-   "source": "지데일리",
-   "published": "2026-11-24T10:35+09:00",
-   "tags": [
-    "장학금"
    ]
   }
  ]
