@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-04T03:43+09:00",
+ "updated_at": "2026-12-04T18:54+09:00",
  "place": "제주 아라캠퍼스",
  "source": "MET Norway",
  "current": {
-  "temp": 5.5,
-  "wind": 3.2,
-  "humidity": 91,
+  "temp": 8.8,
+  "wind": 2.7,
+  "humidity": 92,
   "code": "clearsky_night",
   "icon": "☀️",
   "desc": "맑음"
@@ -13,40 +13,40 @@
  "daily": [
   {
    "date": "2026-12-04",
-   "min": 5,
-   "max": 12,
+   "min": 8,
+   "max": 11,
    "rain_mm": 0.0,
-   "wind_max": 3.7,
-   "code": "fair_day",
-   "icon": "🌤️",
-   "desc": "대체로 맑음"
+   "wind_max": 2.7,
+   "code": "fog",
+   "icon": "🌫️",
+   "desc": "안개"
   },
   {
    "date": "2026-12-05",
-   "min": 8,
-   "max": 19,
-   "rain_mm": 8.2,
-   "wind_max": 8.5,
+   "min": 10,
+   "max": 20,
+   "rain_mm": 10.0,
+   "wind_max": 13.3,
    "code": "heavyrain",
    "icon": "🌧️",
    "desc": "강한 비"
   },
   {
    "date": "2026-12-06",
-   "min": 18,
-   "max": 22,
-   "rain_mm": 19.8,
-   "wind_max": 14.6,
-   "code": "heavyrain",
-   "icon": "🌧️",
-   "desc": "강한 비"
+   "min": 17,
+   "max": 20,
+   "rain_mm": 16.6,
+   "wind_max": 14.3,
+   "code": "lightrain",
+   "icon": "🌦️",
+   "desc": "약한 비"
   },
   {
    "date": "2026-12-07",
    "min": 15,
-   "max": 18,
-   "rain_mm": 33.1,
-   "wind_max": 4.4,
+   "max": 19,
+   "rain_mm": 31.3,
+   "wind_max": 9.3,
    "code": "heavyrain",
    "icon": "🌧️",
    "desc": "강한 비"
