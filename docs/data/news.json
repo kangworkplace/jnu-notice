@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T19:28:31+09:00",
+ "updated_at": "2026-12-06T03:53:29+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,16 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "제7기 서귀포시 청년정책협의체 청년위원 모집 알림",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85cjNQaFBvUlRRMlFSS001azczRU1BajhHR0JZOFpOdjdKelFzZkdJRjdwZUpuWWM0Uy1fVVVIZGpBX0lRdi1XLWJOOXBfUjEtRF8wWlEzc3J5OEtRc3h5U1VKMVlZejVFdzB30gFuQVVfeXFMTk9hOFB2YmJvd05GZ1Boalc4NFZaRDJ4QkN0XzdpTWR1OTlFMzlGaC05VzgzLUwta3Jqc3Y0ZU1BMnFWbXZmaXJLZEZXd1BldFVTejhyMXMwZEZPam9ySXRsRkF6c09nMXFVX2pYcFE?oc=5",
+   "source": "제주뉴스",
+   "published": "2026-12-06T00:37+09:00",
+   "tags": [
+    "제주",
+    "모집"
+   ]
+  },
   {
    "title": "인천 검단구 나선희 의원, 가족돌봄청년 조기 발굴과 체계적 지원 촉구",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05YjFzY0N0VFF0Tl81THMtZTl0dnVwR3dLV0V1VTJGS2hTQ0VLbkpwRGtnWnRjbUZpOEw2VHBsX3JSVVBjMEpfU2t4TVE2YW1TOXRvVmMwRUw5TTdFWUVaS1hNVkFVMUxJQkE?oc=5",
@@ -71,6 +81,13 @@
    "tags": []
   },
   {
+   "title": "최상규 의원, 청년 취업 주거 지원 예산 복원 및 도서관 예산 효율화 촉구",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92WFQxbDRQRjdxb0Y0cThfVFcwd3R1R2dNUV9SV3NuMTI0WW90YTBBYVJiVU1uOTltQVhQQlFwc1FLdjZpZnh1NzdteXFNRksz?oc=5",
+   "source": "뉴스미터",
+   "published": "2026-12-04T16:43+09:00",
+   "tags": []
+  },
+  {
    "title": "월 274만원 버는 청년도…내년 월세 최대 20만원 지원",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ESnAwWHpvdnlDZ1dHbEpRQ2ZqeW1weU1hakdKVHV6bmxacnQ1a29XcFNNNWppSDB4UWtFV0tlRXJhVHFIOWRzREZVckZBd0dpZFZEN0VCNHVrNURLTkw1ZnZOOGJnMUMyUzZIMjVOQdIBc0FVX3lxTFB5anBjUnZ6b2V3aVdNUHJQUjcxeHZzZV8xekVnSU1tYUtTQnVNMHBXb0FwTVpQeXpkSV9xTUNaQmd6c1JHcGVybThLa25WUExGWFNLUGktZzJNYWZ5R0JTVk1kRkpidUdyUEVmR0FiNkRHNEk?oc=5",
    "source": "시사저널",
@@ -102,16 +119,6 @@
    "source": "국제뉴스",
    "published": "2026-12-04T13:27+09:00",
    "tags": []
-  },
-  {
-   "title": "▲ 제7기 서귀포시 청년정책협의체 청년위원 모집 알림",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GWTFvT3duQVpJLUtHQ0tqam42Y0RPYllzcFNyUFR3cDRZeFlGV1BtZlhYcTlleDAyYTJhUkxmdy1jY1owTlFWRWJnazJGVGNUOUFkMWdLQVZYSUdMdGtRN2pxbldkWkVnaVZ0dXF5WQ?oc=5",
-   "source": "제주도민일보",
-   "published": "2026-12-04T12:16+09:00",
-   "tags": [
-    "제주",
-    "모집"
-   ]
   },
   {
    "title": "청년고용, 구직수당 65만원…일자리도약장려금 확대",
@@ -239,6 +246,17 @@
    "source": "뉴스플릭스",
    "published": "2026-12-03T15:40+09:00",
    "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "영동군민장학회, '26년 군민장학생 1,001명 선발 및 7억 4,020만 원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84UjQzdnkzZ25tM01GMVdQTHBKdWh5dzR3Yi1zdWpUbnRmcE83V29JWG9QSmJoQTNLTnJaSkE4a1ZyLUVIazhkRA?oc=5",
+   "source": "브레이크뉴스",
+   "published": "2026-12-03T15:24+09:00",
+   "tags": [
+    "장학금",
+    "지원금",
     "모집"
    ]
   },
@@ -650,6 +668,13 @@
    ]
   },
   {
+   "title": "[함평] 대학생 등록금 실납부액 전액 지원",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10Y21zRS1tcmx3SGpWOW9KZVRaWnpYb3d6WVBCLWtVNjlpeEZEc0VPYU9MZGNLOGVoZ1NpNWJvT0tBVXNXU2c2Q21FSEE5czE0eE56XzZOeVNWN1BBQ3hONTdqRWNrVlItbkE?oc=5",
+   "source": "News in 전남",
+   "published": "2026-12-01T14:35+09:00",
+   "tags": []
+  },
+  {
    "title": "농식품 분야로 진로 정한 대학생, 등록금 전액에 250만 원…청년창업농장학금 1월 5일까지 신청",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iX2gyRGJQVzVtZDFkYWVLTExaQnY5OUE2clJIOW5vSG83MDItTmdSbDY1Um1OUVM4QV9ibm5FQjNCLXdCMDRaLURFZ05lVS1BSk5wZmEyZExuaEt0bG5FTHRhdU00bENQaXBPYWJHQQ?oc=5",
    "source": "피플투데이",
@@ -673,35 +698,6 @@
    "tags": [
     "제주",
     "모집"
-   ]
-  },
-  {
-   "title": "청년창업농 장학금 신청 시작…1학기 740명 선발",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wRWRYbHZOb1BYUVJDZ2gwdU9pWmFzWTQxMTVzRkFuYlpuYUtrcmlFVWlCUm1iRXREbThiOFhpbzNhQ1pnOGpaQTVjaHZPZ0huSlFWc1NyRXJWS2ZKdkRRazgxbVVMZw?oc=5",
-   "source": "비건뉴스",
-   "published": "2026-12-01T11:06+09:00",
-   "tags": [
-    "장학금",
-    "모집"
-   ]
-  },
-  {
-   "title": "제주개발공사, 청년·신혼부부 행복주택 예비입주자 138세대 모집",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42ME80UXJNU2dxd3dyQVpBS0xRLTdWNWRXRnhfVzJfLWloek5GV01vZDZkempMakx1Mm9UYmNWVHNncXk4cXp0ek8yd21EU2NZVnNUVzBBUEJMZVJ6a1VCN2hVYWgyY1JIVk1B?oc=5",
-   "source": "제주의소리",
-   "published": "2026-12-01T10:49+09:00",
-   "tags": [
-    "제주",
-    "모집"
-   ]
-  },
-  {
-   "title": "국가장학금, 10구간에서 5구간으로... 1월 7일까지 신청하세요!",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGxjQWIyY1RURHp5RnI4eGQtazRMWVN3YmU1ZkllRG81elhZSllXRE1jUjRfQkxKQjBscU9JODNjZThxZlVDbEhlejNZZ2lHbmdDSEFHWjlBWTEzejBhUGlnWkxpdUpYYVVyMl9TczVyVGEwZXJrZVkwajVDakhOZWdabHpZVS1yeTJ0eW5Sbzlsc21JQ3dkd3QxOFJ2MkVBNy04M2JzNTJtRzRwMXN1ZXZpLXRzRnNsTnpsMGJGc1BKZw?oc=5",
-   "source": "데일리바이트(DAILY BYTE)",
-   "published": "2026-12-01T09:37+09:00",
-   "tags": [
-    "장학금"
    ]
   }
  ]
