@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:47:10+09:00",
+ "updated_at": "2026-12-10T17:10:19+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,74 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "[청년뉴스] 동작구, LH 기숙사형 전세임대 공모 선정… 청년 주거안정 위한 협력 기반 마련 外",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yb1NWa2FhbVJ5RGZjbEY2SFpuZHdGMUNsX3FHNGNFbmdCbndWaUVYX25ZZ2ZEa1ZlSFJkbnhQcDIzVVdvV2c4bUI4MnhWLUtaWkJpVDJXWVk2ejNlSERQZFdfLW1DLTE1UUpLWQ?oc=5",
+   "source": "베이비뉴스",
+   "published": "2026-12-10T16:48+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "제주도, 청년 정착 지원으로 인구감소 대응 경진대회 대통령상 수상",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oWldpUmo0b0c3M2hmUTJhb3o2QlU3V2ZVQXd2Nm5pWWZOeVllNG9qT3JmOGNVZGg4UVlLQ2pDdWJQc2I0NWhMQ0R3dmJxYzhNV2lkUUV2dE5nRG1sNXhlTVh4cndQSEw4V1NZNw?oc=5",
+   "source": "일간제주",
+   "published": "2026-12-10T11:59+09:00",
+   "tags": [
+    "제주"
+   ]
+  },
+  {
+   "title": "코트라, AI 기반 지역·청년기업 수출 지원 강화…지역사회 상생 활동 확대",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WTXFsb0lBYzFFZ0NBazVQUWVVY3pSUTFoYVhub1JibWpqb25paGJLckpMcnhaakFlYm5KYlM5ZVRvR25EQlhLeUJ1VWR6LUxsVE1XdDh0SFRmX21yZEx1bmE5S1RSTUsxQzJiTkl5bG1FZw?oc=5",
+   "source": "웹이코노미",
+   "published": "2026-12-10T11:52+09:00",
+   "tags": []
+  },
+  {
+   "title": "유한재단, 민·관 협력 복지사각지대 지원 모델 장학사업으로 확장",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mcEdVYXRkaUhkSXQtWGQ0OExnY0lFR2pucl9PblJSZEVJbzdNblBnSVdtZG1kVDBaZzJXTEUxNHZpbmxtdXUtZWJvams4OFVkLWdSMldxNWN6QUpvYUdudmNLdFNkNXZWM0hB?oc=5",
+   "source": "일간투데이",
+   "published": "2026-12-10T11:04+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "유한재단, 위기가구 대학생·대학원생 391명에 1인당 300만원 생활비 장학금 지급",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aLXozNmk3UlhsdmxGZUFwRWZUano3SFdTcmtGblpGWFhDSFA4WndZaEl4aG10NXBHV2RxRUpWTVRPSVM5NktHbjFkQ0hEVTFQSC1sbTlQbE9vamE2UGJLd1g5N3hPa0Fp?oc=5",
+   "source": "데일리팝",
+   "published": "2026-12-10T10:50+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
+   ]
+  },
+  {
+   "title": "건설노동자 자녀 대학 등록금 전액 지원…14일부터 장학생 모집",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qSjZRcHhhektFeVRadUNwZWE1bllOY1RnSTJUaVltMG9IbENCYnIyYnFReE5wUjc3dF80YlVoZ00xOFZEVlZWcG9Xd2RrWjdjRnNocXpOUFjSAWhBVV95cUxPek8xc0phMnU1Ny00NkdaaGpLQ0hxSzZLNmJTcjkxa19QQWpDYkVWbi1VbzJtUW9ZOHVOVkF5eWpsZVZkeG5GU0tlNVp2TTVtcWRxcjdtR29fU1JyeFNESDg4QlNRSkJxaA?oc=5",
+   "source": "매일안전신문",
+   "published": "2026-12-10T10:17+09:00",
+   "tags": [
+    "장학금",
+    "모집"
+   ]
+  },
+  {
+   "title": "청년 생애 첫 국민연금 보험료 지원 2027, 2009년생 4만1000원 대신 내준다…진짜 혜택은 추납 자격",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwR2c2ZFpNQVlIRjhwNDctYUpzZHBLak5JcHVZV3dORldnZHBPUXdKYjdRSUx5UUU4TkNJcEFCN3BUT1hOeVZ1cWtxSHA3cWZJcEN3SkFnLXJmYUpvTy11RmdNOVBhM2RhVVV1S3h2UnpmUEE?oc=5",
+   "source": "경제시그널",
+   "published": "2026-12-10T06:00+09:00",
+   "tags": []
+  },
+  {
+   "title": "시장 조사부터 홍보까지 AI로…코트라, 청년기업 수출 지원",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1bUdfMFE2S1pJVmkySEpHRFpsYlgzYWNCRnREa1VfLWtodlEyUWh5T0xXOENRYVlORE1RZDFoU0hOamtET242U3lMSHdfeElsV0HSAVNBVV95cUxOXzhLdDd3V3IzSlVxUVZmVlo0VDB1LTlJeG5ORzgwRW0tZDQ5aG0yYl9UTjJyMkI5NEV3M05ad210dUtKLVlGUHkyRGs0dnBiOG93MA?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-10T06:00+09:00",
+   "tags": []
+  },
   {
    "title": "유한재단, 복지사각지대 대학생 391명에 장학금 11억7000만원 지원",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10SjRoWUZfWEZkeWJsQkM4ajZSSjZRNGVVV2M5Q3ptNFFqMXJoRE44UmZfNjIwT2xzZnlyVEJDMV9Balc5M0MwaDZuMDJzcW16Z0FPS1Baa3V5VmtPcEw3VE1DLVlIZU0zSWIybw?oc=5",
@@ -295,12 +363,37 @@
    ]
   },
   {
+   "title": "전북청년 취업지원패키지 목표 초과 달성...만족도 96.6%",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPel9EdElzUllKRU00MzFjbHhKN0JqaU9uTEExY3RqelFXUmk3cndXakhsTkVVOFViTXlqR1RWZVVLTzlYZVktd1BKd241cWg0Ri1HcklkNEdOTlNDa2FkSHZlZi16TlhHS29HV1VNYkREZFFLQmZrRVNXeFhMYnBucDRoZTRtTzQ?oc=5",
+   "source": "전북도민일보",
+   "published": "2026-12-08T17:08+09:00",
+   "tags": []
+  },
+  {
+   "title": "유한재단 \"북한이탈주민 가정 대학생에 장학금\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0OVIycEl5S1pyY1BHTWtzalNvSWVFTE92Q3h3bFl4OUg3SWxBUWlfX3NsN3NQUWtqa1k2czYzQVdLMXh1OE1CUXBMQVZVSHo5UWEzMU1fWG1EZ1k1V3l4YdIBeEFVX3lxTFB3dWFJeGJJWVdBOXZyeEx6MkxJdnpYbkZYVnplUjh4aFpqYlo1cmwtLUY1RmlGc3F6UkdQTVFRZ19nTmFQTmxweGRNQnVHTUt2MVVlUF9NeUF5UFVCb2ZDdllZN2JjUGI4MHM5VzdvOGRidFNNS0F2UA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-08T17:05+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
    "title": "흩어진 제주 청년 지원사업, AI가 찾아준다",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95V25SQktESVpsWmtyR0ljZG12YmUtSENtQk55ZmNQZE94MUtuSUlGSGtPSXJiR0hVUC15SklkX3gxbDZlb1BqdkxtZnJBVzB1a1YwbUEwWUI0aVlGRll4VlNxWG1tZ19vZ2I5YQ?oc=5",
    "source": "삼다일보",
    "published": "2026-12-08T16:35+09:00",
    "tags": [
     "제주"
+   ]
+  },
+  {
+   "title": "유한재단, 북한이탈주민 가정 대학생 100명에 장학금 5억 원 수여",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByMzVDNXdwWlJ6NmpFaU94bjFKQXZRZnZWNnFJU0dpaU1jZElUcXpyYTJCUENncFNVRkVUbW53eDl5VXpzU25yTTFQcXd3U3hHSHEyVk1YbVJTZ0dOTHI4aHJkcUdJUkVfNjI4?oc=5",
+   "source": "테크홀릭",
+   "published": "2026-12-08T16:09+09:00",
+   "tags": [
+    "장학금"
    ]
   },
   {
@@ -355,6 +448,13 @@
    "tags": [
     "모집"
    ]
+  },
+  {
+   "title": "첨단산업 인재 양성·일자리 밖 청년 지원…교육부, 4000억 투입",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fVFlPMkNWbkxzT01zTUl1STVaT01uSVdhRFd6TDM4TWhOQVMwX1VrUW82bFA3X3FGb3p4WHVVcWFsTm9qQ3ppb2ZPblV4VkZKb0VwY2t2NlhEM29yWWY1VNIBeEFVX3lxTE9RbU12aXFJb2pNWmktdDRWY1c0eWZ4QUxaSFY2aUhuNFBZaTJpUGhvRVRtRjVxVXVmaGN4VTF1ZTJEcHVoRTA5NEVyd1NjMGd3Z3lXVDg2QU0yTUpDMEFjQzRFeVVHWUhvcFktNkNjbl8wem1SQkp4RA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-08T12:00+09:00",
+   "tags": []
   },
   {
    "title": "금강공업, 금샘문화재단과 과천시 발달장애인 교육비·대학생 장학금 지원",
@@ -625,116 +725,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vNnA1NHNFTkJPR1FQY0NxSFp0MUpfWkdCNFRINzFBTnRhMUZYVjRadmpGYVluMGw2ck9leVhXVTRUaTBhRFQ5WlVLSVVVakloOFAyTFZpeWo3ajl4akwwV9IBeEFVX3lxTE1IdVlyZEJRakYtcVpvQXlZYVVOa2ZmeFA1RGwzOFBFQVZpY2dNdGxuTmY4ZDFSWGNTTTJsRzR4SU5Za19lV0xUanlUMXVhelpoV3NTS1BPTG9BYUcxLTgtYTQxc0lzOVA2QW9MY0gzejdPai02aThHNA?oc=5",
    "source": "뉴시스",
    "published": "2026-12-07T15:45+09:00",
-   "tags": [
-    "장학금",
-    "모집"
-   ]
-  },
-  {
-   "title": "LH, 자립준비청년 등 800명에 입주지원금 20만원씩 지급",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pNWVoRGNOMTFaZVNZaXJ6TDJzVjBSRE96RVRTa0xnYlRJQjVJVEVISGpfNkVYTDlERGpzcTFPeDRYZXJ6TEVNY2lUUGZvTzBxWUlqRGdNc1VFWjAwTFVhSmRTSUV3UzhCNlhJbldzSFlJN0hrWWRv?oc=5",
-   "source": "로이슈",
-   "published": "2026-12-07T15:39+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "\"취업 시 기업·청년 1440만 원 준다고?\"...마지막 신청 체크리스트 총정리",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56bTlkT2cxbGJqN0VTbE8zSVk5bzFtNElFaURNTHpRajdhdldTTl94eUFsbFgzM1p2MmdENERGS2pMWmJ1Wk1SZFRzTEduWFV6Q0Naa1ZPY1B5Y2pQcHYwdXlCb2lDNEk1M0ZaM0VB?oc=5",
-   "source": "국제뉴스",
-   "published": "2026-12-07T15:32+09:00",
-   "tags": []
-  },
-  {
-   "title": "LH, 자립준비청년·가정 밖 청소년 800명에 입주지원금 지원",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wdFFQdWd1U2lJb3dkS3AzaTFPZWRsdFM2TE9ST1p0SEhwMTIyWXpqTHgtNmIzS0JNMW9XdjhGd25VQW5zT0xsR29fS04xY2NVVFBBc0hSeGw5UnlBZFE1Zm51bW1DT2tuamc?oc=5",
-   "source": "뷰티경제",
-   "published": "2026-12-07T15:28+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "LH, 자립준비청년 등 800명에 입주지원금…1인당 20만원",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wWWpBQ09HZWdKTUtUOU1DbFpBeVZRYTdjMGFJaDBzYlVNRS13bGQ0YWZBR1k5Ym1FcnMwZzJVdEU0NXp1Q3VFbDdLWGFWdEpIN3REZ1RVQl81TDNQ?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-07T15:07+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "LH, 자립준비청년 800명에 입주지원금 20만원…60% 확대",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oMnNkZ3g5RjNRUmsyYXFFS1NJcUttSGE3cHV4Rzh4bEFrNmcyUHNlODhETTdvU29Wc0pFN2FubjRralJ5amtzLTNCdEdSakIwRVdiRVFHcFRheWFnVjZZdlVUM3pDMG5iQ1dz?oc=5",
-   "source": "데일리 이코노미",
-   "published": "2026-12-07T15:04+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "부울경 청년인재 정착 지원사업 간담회 개최",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tam5qQUdmRDFRQXpmalprZ3R3UkIwaUNleW1meDBESGVLS21tU3VyU3BGN3FQaVc5czU5RU9YSFlrLWI3bEM3UVlnR21zV2hhczlkX0ZxRUxqbWhteEdpakQxWnlIRFFLQmd2SWdQT2hFem55?oc=5",
-   "source": "부산일보",
-   "published": "2026-12-07T14:39+09:00",
-   "tags": []
-  },
-  {
-   "title": "신한장학재단, 장학생 180명 모집…위기 때 300만원 긴급지원",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WlNSYWgwNWd0TV9UN3hOQTR0S2c3VEpRS3lBZEF3aVc1Z01FcElPcXctVWUtLVFncEdqMWNGTU4tNkVCQWhScVkwbVRlNGZuNzMwYW5Odl9nUzhnUHZkRlBrWHFNWGJfSUxWSDhHSWYxZw?oc=5",
-   "source": "중앙이코노미뉴스",
-   "published": "2026-12-07T14:34+09:00",
-   "tags": [
-    "장학금",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "신한장학재단, 질병·사고에도 학업 이어가도록…장학생 긴급지원제도 신설",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3VThnMTRYbHpQMnAyaW16MHhZc24wREwwQWZXR3VmRTE4bXRoUGxzX0ttUG5fY21rNkhuLUVXTHlNNVAwZng4OFc1NjV1V3ZEX3N1d2ZFMTRpelY5RmRtMmpqOFlVYWVrNU53Nm42Yw?oc=5",
-   "source": "이코노미사이언스",
-   "published": "2026-12-07T14:32+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "신한장학재단, 내년 신규 장학생 180명 선발…긴급생계비 지원 신설",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fbFhWZl9HelhGY1BWdzQ2dE5OTlFSLURqaE94RG9Cb2s4em1tSklhaXY3czAzQjRtZ2U2OWVtSm8zd1R0YXVZV1Z0Z09nLWsxRHpkWllYSVQ?oc=5",
-   "source": "더트래커",
-   "published": "2026-12-07T14:24+09:00",
-   "tags": [
-    "장학금",
-    "모집"
-   ]
-  },
-  {
-   "title": "제주더큰내일센터, ‘탐나는인재 14기’ 취업과 창업 청년 모집",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04a3h2UEJmSXBoaWVkM1hrdmF5TkNyN3VmakNDNzZwX1dNUVNNSUR5OFlWcUlyWGE4R2dZenotQndhVXlsMDhvYU96YThsSTZ6?oc=5",
-   "source": "뉴스미터",
-   "published": "2026-12-07T14:07+09:00",
-   "tags": [
-    "제주",
-    "모집"
-   ]
-  },
-  {
-   "title": "제주 청년 어업인, 월 '최대 110만원' 어촌정착지원",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uLTVJcm1pMnJFdGRVRklZY1NGOUJidnhRS005bGpmemdFVUhLenlLODZ2dmpYNXVCcFFUenFid2tmTFFGSE9XWUswazZkR05od3VXTEpzdWxUWkpWUnZKRGZGTTFCc1hDRWdrMXAxOWl3UQ?oc=5",
-   "source": "헤드라인제주",
-   "published": "2026-12-07T14:00+09:00",
-   "tags": [
-    "제주",
-    "지원금"
-   ]
-  },
-  {
-   "title": "신한장학재단, 2027학년도 ‘긴급지원’ 장학생 모집",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vbi1oa3diSVg0THJ0SzJCMG9lM2VMbDZUZzIydlJ0SXVjX1ZreDBuWXZKR1hXcjJWR2EyX0JoMmZ5ZUp2N2w0NUljNFkwbjJfM1lfd3ZiMmhMRWotRW1TNjhJZ0R5aks3WEx5Wg?oc=5",
-   "source": "뉴스웰",
-   "published": "2026-12-07T13:33+09:00",
    "tags": [
     "장학금",
     "모집"
