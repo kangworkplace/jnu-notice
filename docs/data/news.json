@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T18:20:26+09:00",
+ "updated_at": "2026-12-13T10:27:55+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -48,6 +48,13 @@
    "tags": [
     "할인"
    ]
+  },
+  {
+   "title": "경기도, 청년공간 우수 프로그램 확산…31개 시군 청년활동 지원 강화",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yb1Fvb2hTLWdvZnVNbTB3Zmd6eXQ2b2ZETW9KQzIxQjBnM2RJbjc2STRVYVRFeU1rNEY3VEo3bkE5SDUwT3loejRUVk1UTDI0eTB4RW13UzluakRYYmUzZjIwN090dkRnOVRRSjJxaw?oc=5",
+   "source": "뉴스파이어",
+   "published": "2026-12-11T16:03+09:00",
+   "tags": []
   },
   {
    "title": "청년재단, ‘토크케이션 제주’ 개최… 지역 청년의 지속가능한 성장 지원 모색",
@@ -698,13 +705,6 @@
    "tags": [
     "제주"
    ]
-  },
-  {
-   "title": "민주당, 청년 고용·민생 지원 강화…경제 현안별 대책 제시",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Tb3YxaTF4aFcwQzdlNnJXXzN6MHBPSTJVZzI0OHM2dWZTOEFSTEg5c0pNNi1IU3dCWHNJLWNsbDh4aXZCNGNJUWtBZVdLcjh1TDdRSW5QTG8yMzZOSC1sZ1ZkUHVGTnJUUW5n?oc=5",
-   "source": "일간투데이",
-   "published": "2026-12-08T13:35+09:00",
-   "tags": []
   }
  ]
 }
