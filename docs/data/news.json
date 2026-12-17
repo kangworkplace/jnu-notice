@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:50:50+09:00",
+ "updated_at": "2026-12-17T16:01:59+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,29 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "개인회생 지원받은 청년 96.6% 절차 유지·변제 완료",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tUXMxV0Yybl9ycmgwRm5DY3llRy1oOEd0Wm41TU4wNkl5QWJTOFczcDFOUTJCcFB3TzhQa3ZPOHNEaHpuSE8tNm0wSHJMQUZIXzNPNk9NQ0NYa1JXakRPYlN4MnBuWU04UFVZ?oc=5",
+   "source": "서울뉴스통신",
+   "published": "2026-12-17T15:44+09:00",
+   "tags": []
+  },
+  {
+   "title": "서울금융복지상담센터 청년동행센터, 개인회생 지원 청년 96.6% 절차 유지·변제 완료",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZOUVtOFczbm53MFd5Q3BSZU1uUFZEdHpwbk9DNW94OWlpY2VrMlplTi1ZeEY0RThXckVxa29sZk51anFTUUpSZjFjYktFQzZLRGVVVXhYZTNoWFF5RFZERVAyVzVoWGVhcmc?oc=5",
+   "source": "한국시사경제",
+   "published": "2026-12-17T14:32+09:00",
+   "tags": []
+  },
+  {
+   "title": "기후동행패스로 따릉이 30일 정기권 3천원…제대군인 청년 할인도 연계",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EZ1dMMkdhT3BsZlNhVmpjb2twS2EtZVpFdUo0Z3JkT1hvTXpoWkM2OU9pa0lJcURHeFNmTGNFRzlMcGV1SUc4TXZJM29PV0IzQU9rRmFLeS1kV0FWam5CZjdJOG5CZHp0d2NuTm55TQ?oc=5",
+   "source": "톱뉴스",
+   "published": "2026-12-17T11:02+09:00",
+   "tags": [
+    "할인"
+   ]
+  },
   {
    "title": "2027년부터 ‘대학생 국가장학금’ 제도가 개편됩니다",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3eHFhRUtrdFpGeTg4YVczTFZtUkNPMjlkTDRWenpJVEpPOTFBdm94TUF5bzdiSFoyNXBoMHJjMl9YYlRZN0Q3NktlUlh2Rk1feklORDRMX1dkVElJZVZILWM3cVRPZ3BicFRr?oc=5",
@@ -701,32 +724,6 @@
    "source": "https://www.kgdm.kr/",
    "published": "2026-12-15T13:23+09:00",
    "tags": []
-  },
-  {
-   "title": "영천시장학회, 2027년 장학생 937명에 10억 6320만 원 지원",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pc0dnVFAxelhxOU82dVMzR3VjNXRBWGpoblU2RHk0elBrNzMxdFkzN0xvRG84dENlU0o1V0xFU3VlcEo3QmdrbVo3VlpIN01FVHBmQ0FmSXZOc0ZpZEpHYWpENWdRT2M?oc=5",
-   "source": "국제i저널",
-   "published": "2026-12-15T12:58+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "청년 국민연금 지원 신청 10만 명 돌파",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUW9HODdldXdTVHFsckJ3N2x4Y0cyT2drQVhIQkp6c0k3OUk1WnRPVThueUF4MGZfQmZKMks1VWhiSTFJeFpzcVNSaTBuYUxyRExCcGxiS2dYWXl6clVSekR1X04yTUkxTWp0WWprWXRxZw?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-15T12:46+09:00",
-   "tags": []
-  },
-  {
-   "title": "영천시 10억6천만 원 장학금 접수 시작…우리 집 대상·마감일·신청 방법 한눈에",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvczdwS1gwTjFDZHhVcVhReHZldEd4bXZQZXYtcUV0NUY3bmw1NEN3ZFpnSTBzSVN5WGdVbXloRUgzanlhUnE1Q3Z0a3N4dEJ4S3VsdDBCQ1dUWGhPeFFuRXRsNkJvV182amoxUHF2eTByVF94bXdYOA?oc=5",
-   "source": "더피플매거진",
-   "published": "2026-12-15T12:42+09:00",
-   "tags": [
-    "장학금"
-   ]
   }
  ]
 }
