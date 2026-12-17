@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T03:49:30+09:00",
+ "updated_at": "2026-12-17T09:50:50+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,34 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "2027년부터 ‘대학생 국가장학금’ 제도가 개편됩니다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3eHFhRUtrdFpGeTg4YVczTFZtUkNPMjlkTDRWenpJVEpPOTFBdm94TUF5bzdiSFoyNXBoMHJjMl9YYlRZN0Q3NktlUlh2Rk1feklORDRMX1dkVElJZVZILWM3cVRPZ3BicFRr?oc=5",
+   "source": "BBS불교방송",
+   "published": "2026-12-17T09:00+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "[12월 17일(목) 오늘, 서울시] 따릉이 정기권·제대군인 청년 할인 혜택, 기후동행패스에서도 제공",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTVjTHNJa3Q3Z2FsSThUbWUwdkxMdk9vMWMxaUVXNFMySkdNSkJ6YnBabmtzdzVYUjJ3N0xxbFJuMk0wWFF6Q3VGSWpTRFpISnN5OEdzWHpFY1JZakUzVGFMdVZ2OVpuLXJ4WkxXQ1FlOHdiRmFvU3U0anFxbUxjb0trMVpra2hLMWFHaUlOLUo4blo5ZGVTZUhhYW9ZT2RRTG5VcEU0ZmJrc2hqSmFVblhsT3ZQNFY4c2Q0OVJGTThQWDFka0JRY3NZMWloWDl5S3c2MWc3RmE1RFlCQ3NTbnRqUnIwSmJYZ1JHb09B?oc=5",
+   "source": "데일리안",
+   "published": "2026-12-17T08:42+09:00",
+   "tags": [
+    "할인"
+   ]
+  },
+  {
+   "title": "2026년 경주사랑장학생 장학증서 수여식 개최, 중·고·대학생 614명 선발",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lbEMyb2hFVC1kc3RqNUdHOUJrcDZtSkgxbFpnWHdkdGp3cFRRMjRNMkJvSzB1ZlNKaEhZM2xjS2p2R0sxeHRQUnh1ZG1WSWk0bU9aaDNZazFvNkFIY2RXdFRTMA?oc=5",
+   "source": "인터넷조은뉴스",
+   "published": "2026-12-17T08:39+09:00",
+   "tags": [
+    "장학금",
+    "모집"
+   ]
+  },
   {
    "title": "따릉이 정기권·제대군인 청년 할인 혜택, 이제 기후동행패스에서도 누린다",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5Q190XzhUb0ZqaFhtdWQwM0J5NlFNZjN0TEw2RURGRVZaZDFXZDY4YXp4SlU4Xzg1ckZQcmFGaEtrLUtBSjROOFlKRVk4LXdoLXdFNFA3RzB3eXdYUVFoRFFDdGc3NWtuZEJPYktyZ2M?oc=5",
@@ -294,6 +322,15 @@
    "title": "'기후동행패스' 따릉이 정기권 3000원에…제대군인 청년 할인도",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xczhKX0J4Y3dzZmVUbnhOVVREb1g0YUE4NjZGME5JY0RyanNOQUdOb3pBcWVHQlo5UkZCUGtobFVxV1lMcU01bEhkcm1vSmxuUWFyekhB0gFQQVVfeXFMUG90QUZtejZLbE0td0d4b3Z2dDQtUkNyMW9udHAxUlVyc25EaXJJOVhuT3ZFUFJ6ZzlnSTg4Z1RDR2ZjM1o3NGFDYURFcDJDNXk?oc=5",
    "source": "더팩트",
+   "published": "2026-12-16T11:15+09:00",
+   "tags": [
+    "할인"
+   ]
+  },
+  {
+   "title": "기후동행패스, 따릉이 정기권·제대군인 청년 할인",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fSTFrMXkyQUdDN3pZZ2tJRTM5MTZqb0paZmpxYWZvc1NUZjNDQTJUX0dmVjkyR1Nrb2lFdkJScUxlWGY4MnBvREdEVmFNRWpkOU5PVw?oc=5",
+   "source": "노컷뉴스",
    "published": "2026-12-16T11:15+09:00",
    "tags": [
     "할인"
@@ -689,46 +726,6 @@
    "published": "2026-12-15T12:42+09:00",
    "tags": [
     "장학금"
-   ]
-  },
-  {
-   "title": "청년 지원금 최대 2400만 원 지급…조건?",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hNnFlZ01RUjFFYm5kZmQ0UUpMMm5ESFRxQklld1hRQ2dRUWpNUkFPY1R4TlFVeHpWVlBUb25sZUMwRm16ZHVIM2ZDLTJWVEl3bzBrajRQTEtGVy1VX1IwRUl1bER0S0VCWndnbHJsQlQ1Zw?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-15T12:23+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "행안부, 청년 일경험 우수 지자체 31곳에 43억원 지원",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81OXFHVkM0eTllRE9RYTRGRUpkRndZbHNoMkNVbjRZUVJhd19TRnBGRVJ2OVZhYVdZV0lDdVNtYzFHMkYyYWJWSVBBb1RvSzFsWHFFV3BlUzlBbm84NGRmdkRHbWszeHFuaUHSAW9BVV95cUxObWhMdG5fWTBYME9kR2VPeWZjbWRtbVlwOUVtRUR6RkpZVmdKdVRac05zanJUeHF3ajhRTE5SMHVYdlZDYmw0Wmx3TFIyMmhjdy1hSmRycjgxQTFWSkRBc1ZEbTVjV3RnZkVuN1cxazQ?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-15T12:00+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "제주에서 살아보며 다음 챕터 준비… '청춘정거장 in 제주' 겨울 시즌 참여자 모집, 최대 45만 원 지원 - 청년개발자신문",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RM1lwWmZYWV84WllFc0JzMnFQRmFBVmNLTkFDTEx1dWNNZjBxcHFTcDNnY0MyRXVLSWwwZG9FcGpicW5uQUVaS2dRZWdVblE?oc=5",
-   "source": "데브타임즈",
-   "published": "2026-12-15T12:00+09:00",
-   "tags": [
-    "제주",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "(재)영천시장학회, 장학생 937명 모집… 10억 6천만 원 지원",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uNFlOMnVuZi1ueTRTcGZEM3NPdjc2bWlmYW82RlMwRnl0dTlCSFdwc0xRel80M3RKT0NhVEF5S1Z1QmgwZnZoT0d3XzVKSHpQbWZhemROOVYzUWZzakJGYXcyc2k5eGtZS2lj?oc=5",
-   "source": "웹플러스뉴스",
-   "published": "2026-12-15T11:57+09:00",
-   "tags": [
-    "장학금",
-    "지원금",
-    "모집"
    ]
   }
  ]
