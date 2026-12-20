@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T06:58:31+09:00",
+ "updated_at": "2026-12-20T15:01:30+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,15 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "김포시의회 박재영 의원, 청년 취업장려금 최대 300만 원 지원계획 검증…중도 퇴사 관리기준 확인",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ycDlpSDdNbGxGT2lkRWdZb3lhMUQ5RW51WUJxc3NqUGlYbEhKRF9zWkRQd1MzS090N0xtZ1NaVXpTMlhvRUk4Y2dYVzZxR1hydFVPQVZNa1pYSG5kZ3gw?oc=5",
+   "source": "자치의정브리핑",
+   "published": "2026-12-20T00:16+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
   {
    "title": "셋째 이상 대학생은 등록금 전액을 지원받는다는데 9구간이면 얼마나 받나요?",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sWnRzcWJOTmt1SmI2SDhIdFM3cEwtODk1TUpFNklabG5PVk1lUDk0aWVWTzhUc2NRNVJvbF84NUNlSjVnSVdvNUFn?oc=5",
@@ -23,6 +32,13 @@
    "tags": [
     "장학금"
    ]
+  },
+  {
+   "title": "“청년 디지털 튜터 소상공인 현장에서 디지털 전환 지원”",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZU9nVTg1T0Z2LUZMOVU3c3lpZllzM0xYY3NIdFRCTmFIV3NZVjF4a1ZqQWZZd3k3dW9rX1E2bFlsc3g3NE5OUEV6MFM2OEF1bXB1aFktZFEwX2lWRHlnN1l3ZVFWZjJRUC1fRA?oc=5",
+   "source": "일간제주",
+   "published": "2026-12-19T17:57+09:00",
+   "tags": []
   },
   {
    "title": "2027년 1학기 국가근로장학금 1차 신청 1월 7일 마감",
@@ -706,24 +722,6 @@
    "source": "뉴스앤넷",
    "published": "2026-12-16T14:36+09:00",
    "tags": []
-  },
-  {
-   "title": "‘따릉이’ 정기권·제대군인 청년 할인, 기후동행 패스에 적용",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JTXpxZFdwVGJVaHJHMEJxWlBfNXBBRzZCUEpGQjJ0THZhRm9ydml0WGkwMGwxZkZja2pyWm5ITFA1dTBHcmNKYURZSDk2SGltSHE0bGFxSkM5T3R6Y3fSAWNBVV95cUxNZEpDMjFUbFFXNUhTNkNROTFiRl9nWTZwc2p6bmotVkd4a3NWaHRCQUV6eEFUVG5TQ0RfeTFiS0xCX01rMlNGMlRsUHVoblJoMTA0T1dRX1k2amlvWjEya1QwdTA?oc=5",
-   "source": "채널A",
-   "published": "2026-12-16T14:08+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "기후동행패스 따릉이 정기권 57% 할인…제대군인 청년 혜택 확대",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54YzVvTG90Wk5ob00tNmZjUWN1Z2tYaWFhMzZmVkctMkZ5bGNWN3ludGg0N3pLZW1vcUJ1RlV4NXBzM0czRzdYdkFkXzNYbEVjWFBTeU1BVDdlamlGa0xHRVpfdF81d2Z1blBEeUln?oc=5",
-   "source": "OBS경인TV",
-   "published": "2026-12-16T13:50+09:00",
-   "tags": [
-    "할인"
-   ]
   }
  ]
 }
