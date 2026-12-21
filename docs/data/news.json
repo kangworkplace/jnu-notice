@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:07:39+09:00",
+ "updated_at": "2026-12-21T09:20:01+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,40 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "대전시 청년부부 결혼장려금 내년부터 '온통대전'으로 지급",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOVjFXUjU4NjhEeVJwUTQwYXdkTGMzTWFwUkNTSUJBdC1kdVRGOW5oRFpjTlBibndpZ09QdTExd3FOQ2N0MEFyZEQ5WElRVjlzQlRjNFk2cVFsallseXhudA?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-21T09:08+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "SKT, 연말연시 프로모션 진행…디저트·외식 할인부터 청년 로밍 혜택 등 마련",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IbVg5OXRqMDJQQ0VRV3JWVG5VeThqWDlxODV1Sk84SWhNSzJTbUlpdTN0aV9nTHBDelJkX2w4bS1wSUZqOEpYSy1VTE9VWmcwOS16b056eDRoRzFzeDJ4MDI3aFR2RU81RlE?oc=5",
+   "source": "컨슈머타임스",
+   "published": "2026-12-21T08:46+09:00",
+   "tags": [
+    "할인"
+   ]
+  },
+  {
+   "title": "대전시 청년부부 결혼장려금, 2027년부터 '온통대전' 지급…가구 대표 신청",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OYlJvcjI2ZGlyZ3RRbzcxMWdDQzdfVjhGb241UHY3LW1ENU1XZ3J3UmFSS3MyNUdBWFlpSFVyeXJnNHhNSXFfbEZmY1R5cU5UY0NxZ1Q2c1BfTkNEeUV3WGFjU1MwYWQxS0MtYjlhUWQ?oc=5",
+   "source": "신아일보",
+   "published": "2026-12-21T08:22+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "청년부부 결혼장려금, 온통대전으로 2027년에도 지원",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzZVhOa0ZCZDQxbVJpQTV2ZXYwQS1hRmhmbGs0Z1hlNjBiRnZBRUhPWHRrd0c3X3BNU0JwN1FMZkRKZzRPRnN1V2lsdzU3ZUJxaVJhclhzZHdvNko3VTZfdVYxLXhRdnMwRTNQT3pGNXBYdw?oc=5",
+   "source": "웹이코노미",
+   "published": "2026-12-21T08:09+09:00",
+   "tags": []
+  },
   {
    "title": "2026년 귀속 연말정산 달라진 4대 혜택…주말부부 월세 각각 공제·대학생 알바도 등록금 공제",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuOExtWEhHZVhVdnhmOVZnZzE3MVdwVk9qcE1NRFNHdHM0QU1yMTVtbmNDSWtSV3o4OU1uWDRBaUxBWFJ3ODZuVWNGNUY0R0lYcVQ4SEl3Mll3NUZpRkprMmhrckNFNzZO?oc=5",
@@ -180,6 +214,15 @@
    "published": "2026-12-18T18:11+09:00",
    "tags": [
     "제주"
+   ]
+  },
+  {
+   "title": "9월부턴 '기후동행패스'쓰세요… 청년 혜택 39세까지 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Vb012eGhiV0tmaklHQWtqVVdSZE45Q3Z4bWZkenV3c0RDZ0hUTWgzbDg3Zm0zcGlyNnAxRFdObTVHQkhIQndGZlEySjk1bnAzU2owWko0d2NLc2JaeF9QLTNRb1hBUWs?oc=5",
+   "source": "은평시민신문",
+   "published": "2026-12-18T17:00+09:00",
+   "tags": [
+    "할인"
    ]
   },
   {
@@ -671,51 +714,6 @@
    "published": "2026-12-16T16:54+09:00",
    "tags": [
     "모집"
-   ]
-  },
-  {
-   "title": "경주시장학회, 지역 미래 인재 614명에 10억 5050만 원 쾌척",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kb2EtQ1N3STJEVWM4bW15R1Z4U2JVakJxQ3hoTXFLbXRfaXRIS0gtMHFkeVIzeXUwZHJ2OFN6VFFaX1hNSkZ2RXp6YmhjZjNMRTFra19ubFU5UFRfc1Z0STFxLUUxMU1XMmtITtIBcEFVX3lxTE9xMHh0NUtDRkVma0tKZ09zMWdQVEE0TlUtQ20tb3MweDJRSnAzVzBQNHZUOTlyOHhNaGlvX3p6bFAyZjVBeW1YaXJRU3VwRHdQbF9VckprTnZzYk16a2ZabHBEd2IwYzBBblRoMEhSWUk?oc=5",
-   "source": "글로벌경제신문",
-   "published": "2026-12-16T16:45+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "NH농협은행, 금융교육부터 농촌봉사까지…지역사회 누빌 대학생 'N돌핀' 모집",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWWHZZSUZEV0xMX0xDdDBvYXRHRFpBSnVzcVZ0YWxHTExVVHZiNFZSM3JRenVnbXZNQmVPRGZoV2lDY2lSeHNkTnlEanVqVHRlV2hvT3ZpVGk4RUFCeHRPa3c4ck5XRXVheVktLW8tVQ?oc=5",
-   "source": "이코노미사이언스",
-   "published": "2026-12-16T16:39+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "NH농협은행, 내년 초까지 ‘대학생봉사단 N돌핀 15기’ 모집",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yTUdyRFQyQk5RcjBUUEdxdFJLMDZ2NUdFSTRYaFRmUDVlYURPcHU3M21OQlNNSm14X2sySi02WHV1VVdxVkdTRWYtNzViM3RLcThPd3pXRFh0V0k3UEN6TE93WkR5N3d0ckxV?oc=5",
-   "source": "한국증권신문",
-   "published": "2026-12-16T16:39+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "NH농협은행, 대학생봉사단 ‘N돌핀 15기’ 모집",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VYWt4S3psUEd0NEh6NTRVR3pKSGdZNVVMdUFjUUhIZkcyek8zYkQtaHREZUpkLVdqNzNoUE55ckVBeWdNSXdiWjhVd0paMWotTDZlR0tEZ0hrbTdNMGs1eHNkRUNlVGxhQ3d3?oc=5",
-   "source": "BBS 불교방송",
-   "published": "2026-12-16T16:23+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "제주대, 청년 마음건강 지원 앱 개발…내년 초 출시 목표",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KU2ZDSjFfVG9iVlphMmx1d21SZEY0SDZReWM5cGRqOHptc1lBZzc4MHM2d3lWVVp6OHkyMFJTOG9sWWh3Q3ZtNnRiZ1djaHI0bVl4a0VLdG13aC1UY0xOSmVydEZYY1E?oc=5",
-   "source": "제민일보",
-   "published": "2026-12-16T15:50+09:00",
-   "tags": [
-    "제주"
    ]
   }
  ]
