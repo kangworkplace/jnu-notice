@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:37:25+09:00",
+ "updated_at": "2026-12-27T08:30:29+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,13 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "[60초 교육정책] 대학생 AI 구독료 부담 '뚝'…내년 3월부터 공동구독 지원",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91aEtDRzdBYjlCRlVzb0RIM1U1MzlIV1V3aGV3R3daWG1yUGg3TV9BY2dZUGc4V29tdnEwMl9UMG9BcHNqWUlyOXR3Y0duYnBJeTQtR3RWYTFXSWl0?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-27T06:00+09:00",
+   "tags": []
+  },
   {
    "title": "제주 청년, 세계 외교 현장으로…재외공관 파견 참여자 모집",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xdy1vR2V5UGsyR2plWkVaME5jcEx6aDgydGFtb0RpM2hsTUdPSXYza3lqcmR1YmpHMVlDYmVUUFMwUmFQanl2WUtwT19yYzhRMjdPR1o0WFVMT0FfTHpEOXNtVC12MjVt?oc=5",
@@ -43,6 +50,15 @@
    "published": "2026-12-26T18:44+09:00",
    "tags": [
     "지원금"
+   ]
+  },
+  {
+   "title": "서울시 청년 AI 성장권 신청: 청년 50만 명에게 고성능 AI 이용권 1년간 무료로 지원해요 🤖",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZnRVWF9YTlpoSS1IbDVzQ0ZlRXBSR1RjUE14bkZhR3M0QVRsV19VSjBDUUhXUHlnUVZRcUpvYm84WGZIUkdCVmg4aHRETXBlWkg3dHZB?oc=5",
+   "source": "뉴닉",
+   "published": "2026-12-26T15:00+09:00",
+   "tags": [
+    "할인"
    ]
   },
   {
@@ -212,6 +228,25 @@
    "tags": []
   },
   {
+   "title": "인하대, 외국인 유학생 장학금 대폭 확대…일우재단 3년간 8억8000만원 쾌척",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fSF8tM2N3enJOMWFJTjRtVDN0Ny1CaktTeHlrUW1LUVpsVjFGOVFGQ1RqZTJJdTZFamlGSXZLNEpMLVpzY1BobVZiS0lDVG9pTVlJd1FxYUdwZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-24T11:52+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
+   ]
+  },
+  {
+   "title": "숭실대학교, ‘동작장학재단 장학기금 출연식’ 개최",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OT1ZnRlVkMktvNUtLVllmVDJnbkQtMzBwLWhYUUdjQi1QRngzdUhDT0VtZDZhX3VrekpZT2NOMEF1RnFBQkJUZVoxdC1WMjY4?oc=5",
+   "source": "뉴스미터",
+   "published": "2026-12-24T11:43+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
    "title": "백곡장학회, 장학생 12명에 총 850만 원 장학금 지원",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ET2duUXNoQWNMZUxhdDR2ZC1NaHg2UWNNSkd6VDdpOENNTGF5T3JmZWJfZ0dNQjFLY2pJV2dzdjh3ekU?oc=5",
    "source": "뉴스팟",
@@ -242,6 +277,16 @@
    "source": "EKW이코리아월드(동포세계신문)",
    "published": "2026-12-24T08:05+09:00",
    "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "제주개발공사, 청년·신혼부부 등 주거안정 돕는다… 행복주택 예비입주자 138세대 모집",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Xd0NlSy1meVEwbzFOT0NtR1VkY282OU03RFFuYjNIV1NlTVU1bFZwMFBjbTNFb0ZLTHlFMkp0Wm5aXzFncGhZY3FoaDJXdlhfTExjV2pIVjh3QVRFTm9yYnZGdTFlWlFnWU9BZQ?oc=5",
+   "source": "일간제주",
+   "published": "2026-12-24T07:31+09:00",
+   "tags": [
+    "제주",
     "모집"
    ]
   },
@@ -345,6 +390,16 @@
    "source": "뉴스락",
    "published": "2026-12-23T16:47+09:00",
    "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "쿠팡, 독립유공자 후손 50명에게 장학금 1억 원 지원",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lNFRDTXJzWlliU1ZlUFQwT1lsZ3FoX05YalZ6SkE2Q3c0MnFZRVJpMEVqTkE4aFBSV3N0Q1AxZjhYQmRydW1sX2dCZ3c5NWppTzk2RnQtcTJtNXFjSTIwTkZMVER6dHJjNGJB?oc=5",
+   "source": "BBS불교방송",
+   "published": "2026-12-23T16:46+09:00",
+   "tags": [
+    "장학금",
     "지원금"
    ]
   },
@@ -642,66 +697,6 @@
    "published": "2026-12-23T04:48+09:00",
    "tags": [
     "장학금"
-   ]
-  },
-  {
-   "title": "수당재단, 성북구 가족돌봄 청소년에도 장학금 지원",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zREEzYjRMVi1TeWJ4a1RxTE5LLWRGcXRMRkNqWkJNY3EwSy0zN19nX1B2c2Fsamo5a2o1UHRqeE4wV1pQcTJ5YXNMZHNBTlE4S01Icld2T2dyVzlVVk1WWTFNZnRPT2Q3ZW9z0gFmQVVfeXFMTnNVNE1FRUtVYXAya1RCTTZFbmlmRHVkZ3NsWlkwb3pCU0F4Rjk2dGxRb2Y2OF9OandCajNpUWRBTkg0MHF6aU82VDRJRTlZZVRudlhUNG9mRHIzaW1PSmJZcVl0VnF3?oc=5",
-   "source": "동아일보",
-   "published": "2026-12-23T00:30+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "제주청년센터, 2026년 청년정책 종합상담 청년 수요 맞춤형 프로그램 「글로벌 괸당 만들기 (Strangers No More)」참여자 모집",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00cHBMSVRrYnBnZ0FSckNZUC14cmNzVUdJMXBHRDNJbUZVNzE2amcxa3d6bFRRWnR6Ry11TUJ1Qk5Kek9VdEVxMXQxemI2R3QtdWI5VEpqa3NBa2NVRERqQlZjRTBVNkozd0hnUA?oc=5",
-   "source": "일간제주",
-   "published": "2026-12-22T23:14+09:00",
-   "tags": [
-    "제주",
-    "모집"
-   ]
-  },
-  {
-   "title": "전세보증보험료 최대 40만원 환급… 무주택 청년·신혼 100% 지원 조건과 서류",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xbENHVlh4TEpGSEpJNDRZYVduTHdua2UyRW5qTW1LRnB4WS1WbkdoRkdmTGNlNnB2czJrVkVZUGRMQ2tZcjJXUTZ5Wm5kZDFRXzZQOVZkRXYxSXJUZUxPWGFORTViVGRjQ3lF?oc=5",
-   "source": "https://www.diarypoint.com/",
-   "published": "2026-12-22T23:02+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "[청소년뉴스] 삼양그룹 수당재단, 가족돌봄청소년 지원 장학금 4억 5,000만원으로 확대 外",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TnRqdi1DbnVJZkpDME5fLXdodW9FWHZDbTNVbF81TVQ5dEpPWGZ4X0JJNG5yLTVfQUw0S1lIMmNCS2gtVk9nVnJKTWtPV0l1UkVMZU9Rd1JxUF9kVDc0M2Y4QXozZ3NtalJTag?oc=5",
-   "source": "베이비뉴스",
-   "published": "2026-12-22T22:27+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "‘수료 장학금 100만원’ 제주 콘텐츠 AI 부트캠프 교육생 모집",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVlQwdF9oQ0VZbDktOG1YcHI3TUtzMlF4Zjd4OFVWNE9qSjZuRHQ2MERtcWVCVU1EVldrNG15YjlkQ1lXVVJiT0hDU2c5RVVHNjg3VllRRGZ3bUttcThud3hEbjhhSDRuNDZ6Zg?oc=5",
-   "source": "일간제주",
-   "published": "2026-12-22T19:27+09:00",
-   "tags": [
-    "제주",
-    "장학금",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "제주 고립·은둔 청년 지원사업 성인지적 접근 제안",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCRXFVRHByM0t0ZGpqdzZHZGdaY2hhbEI1SjBrd2ZzczFWR2k0VlNHbHJSTi1fVFFEcHVCeGxJUHV6RnQzZ2tkWEUtZzhhYWE4U01jcUU0WnNmdXdDaWJpd1M3RzZ0SWh3QVZwMA?oc=5",
-   "source": "제주매일",
-   "published": "2026-12-22T18:09+09:00",
-   "tags": [
-    "제주"
    ]
   }
  ]
