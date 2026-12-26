@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T02:20:43+09:00",
+ "updated_at": "2026-12-26T11:34:37+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,13 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "청년농 지원받아 대마 156주 재배한 2명, 징역형",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03NWZUQkJqdHZYZl9ya2ZYNE0tNnlqN0x0Q0xWdzV5RXg1cjdaTTh1ZFBVZDljQkdXNDZFOUpwSW9iQ1NVNHc0WUJnMA?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-25T15:10+09:00",
+   "tags": []
+  },
   {
    "title": "정부 지원금 받아 지하벙커에서 대마 재배한 '청년농업인'",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qYmZab1Q2Z29CbGpMVkkxNmY1emhWMHpvMzM4UUh1YjlsZm1VY1A0TG03cDBmdVhsUEJvUnBSU2V2dVVCNUdSdl9BVWxUaXZob0JfSWcxamltVGljVkRqTHdR?oc=5",
@@ -104,6 +111,15 @@
    "published": "2026-12-24T15:37+09:00",
    "tags": [
     "지원금"
+   ]
+  },
+  {
+   "title": "무림SP, 우수 패키지 디자인한 대학생에 장학금 전달",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WNko0SGFFbUVaNVJBZGpoMWxqMTc2REl6NktfMVRPY0VzYmNnZVFHZ0JaOFVmZnhzNy1JS2hzZTZnaTBkeFRtS1EtNkJMdWdMTFVndTFB?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-24T15:16+09:00",
+   "tags": [
+    "장학금"
    ]
   },
   {
@@ -452,6 +468,13 @@
    ]
   },
   {
+   "title": "자립준비청년 54명에게 첫 가구 지원…퍼시스그룹, 서울시장 표창",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93eTNVOTJnRDducUtpbU9KVFYyYnQ5a1FGZlFsOHZBa2ZkdWduaDNCSHEtenY1dnhCWTdSZWdBUjNoWUVtNlRneVNoQTl3X1NEQ0Y3SEZhVklmbG1OU2ZCMHhMVElERE5TdTRZYQ?oc=5",
+   "source": "뉴스탭",
+   "published": "2026-12-23T11:15+09:00",
+   "tags": []
+  },
+  {
    "title": "한국투자증권, 대학생 서포터즈 ‘BanKIS 버디’ 3기 수료…우수자 인턴 기회",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42TnFwSVo3TTF2OUd2VmdvOTMwVEk1MFo2djhGZnhXTGt2bUJLMnkteTlhS1BXT1hPQU5yMDk2Y0lPTFhoQ0JMcTNCTDdqUUQxUWVTVEk0aDBBeW9NcGhXd2g3NWt2THV5MGVZQ29R?oc=5",
    "source": "일요경제",
@@ -682,34 +705,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1icTI5dEtHLUlkekwyYi1MaTJLLU5LQ0ZoT18xdC1UbUNNX2V0ZHRtSlg2LXRyblJVWkVkUHF1UTBRc3VxX0NjSmVoMWhmYU1VcTZVeC1ScDB4aEE?oc=5",
    "source": "강원일보",
    "published": "2026-12-22T14:16+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "월 230만원 받고 ‘첫 경력’ 쌓는다…대학생 6만명 현장실습 지원",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTZnVKUk5ubVRDUnh0bnViSThEVEhZRllyMkloWEZrTkV3YnJSbHRaSnhUczdTSUxONGFnbWhfQ0EyTkc5Q0FDQTl6SWNNazlLRUhPRktwaWpRdw?oc=5",
-   "source": "농민신문",
-   "published": "2026-12-22T14:14+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "쿠팡, 순직·공상 소방공무원 자녀에 장학금 1억 5000만 원 지원",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XOGdtcmxuWXpBdzIzYUFYSU5CT29mcXYta1FYWFg2dFJUTTFVVWthMTFQV3JHV0EzSnlIUmw3ZFBsdmF0cXFRbGRyVVVmRkc5b0I1QnB1NnB0R2pycGRCZ2E4N205ZDdiUlpV?oc=5",
-   "source": "테크홀릭",
-   "published": "2026-12-22T13:30+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "[뉴스] 국가장학금 지원 구간 ‘10→5단계’로 개편, 우정장학도 개편 진행 중",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtX19qVUZMOGlVSEVoZFF2RXhmV2dHUXFiUUtMYXJVZ2twMFFQZWNUeUFqdGY3b0ttN0hXeXFNUk5yWFp6Q0VPeGlQSkttSVZpM0ZUdlRRREtRQzhFNnNISWkzT3Y5LWI4VjNJT3hDRFlWN3N5UFE?oc=5",
-   "source": "경희대학교 미디어센터",
-   "published": "2026-12-22T12:44+09:00",
    "tags": [
     "장학금"
    ]
