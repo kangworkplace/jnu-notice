@@ -1,3 +1,5 @@
+
+
 name: 공지 수집
 
 # 30분마다 자동 실행 + 필요하면 Actions 탭 → "공지 수집" → Run workflow 로 수동 실행
@@ -61,3 +63,6 @@ jobs:
         run: |
           echo "::error::제주대 서버가 GitHub Actions 접속을 거부했습니다. 공지가 갱신되지 않았습니다. 잠시 후 다시 실행하거나 PC 에서 update.bat 를 실행하세요."
           exit 1
+- uses: actions/checkout@v4
+  with:
+    ref: ${{ github.ref_name }}
