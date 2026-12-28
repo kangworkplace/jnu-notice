@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T16:09:29+09:00",
+ "updated_at": "2026-12-28T16:32:40+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,31 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "금강공업, 20년 넘게 대학생 장학금…과천 장애 청년에 교육비",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZQ3dpWkw3SnBVRWdxdF9WcEE4Y0FlaVJnYTN6VUFya1VIWXJ5M01pY0IwUFR6WFEyOXlQZ3lqMEVrT09TMkM3aDJwTjZhTko1OUJrcnJzeTZ5dw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-28T16:11+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "준비는 꼼꼼하게,문턱은 낮게, 부담은 가볍게... 내년 청년농 지원 확 바뀐다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pcS13OTZzUjA0NGJrRlF5cm5MMlZOaHVUYlZleVFBdF9ZbmxlUFVfeG1PMWJtSXRVWEx3M0RBcHdWZEQ0MlhOTDRueDJkLXZacFBjNFhFUnNsZlVZSk1aMHIybmJTRFpfQnFmaA?oc=5",
+   "source": "메가충청뉴스",
+   "published": "2026-12-28T16:05+09:00",
+   "tags": []
+  },
+  {
+   "title": "청년농 부부에 파격 정착지원금.. 최대 월 220만원 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xeERxdlg3ZHNRRmgyNXkwWkFFSlRIdHB4eHRUUnQ2MFNNUDhZU1VvV0w0cF9BLTZOeVdEVnIyVVkwQ2ZUQ3lXMFVlNnM0RmNJdzdIYkVfQmZiUHFDTEp6Sk9MaDE1bGtKTlhuYw?oc=5",
+   "source": "지데일리",
+   "published": "2026-12-28T16:02+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
   {
    "title": "미래에셋박현주재단, 해외교환 장학생 누적 8441명 지원",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15S19uQ0kxcGZOTGpMT191aXpYU2FOVjVUU1A5MTFyTzlYay1DdFNkUEVJbjNfbG1aQkRkWG9jS3dIU0N3cnhobUVrVnBjQmFCOVUtQldKRkEtMTZlbHljMmtB?oc=5",
@@ -143,6 +168,15 @@
    ]
   },
   {
+   "title": "청년농 부부 대출한도 5억→10억원…정착지원금도 각각 지급",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yNEpFY1RpM2ptbjBhZkRQd0lOUEp2enR1Qm5seGZVbEYxZS1jNUgxVmlLN2cybjREcUNFTlNEQXJ6ZDZ2VTRubFpNTTV5RlRGMzlWU1BvRi1HTmNodXVoZGFn?oc=5",
+   "source": "매일신문",
+   "published": "2026-12-28T14:25+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
    "title": "청년농 부부 각각 정착지원금·육성자금 받는다…창농 준비기간 2년으로 확대",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTaERqMjM0ZU1PX3dwWm5iMHNDNWIzUkxzLUJJdTNCd1FKLW1ncGlUYVlVR2V0SXJDWkwxTUh2YVhac0VkTVVJX19uaHZ3MXQ1VlBFR1JZcUdxQQ?oc=5",
    "source": "아주경제",
@@ -165,13 +199,6 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4cHhwNXhMNDBsSnNhTHo4dF9ONXEycEJlQjZILS1ZMXJNdVZoVndFZy04Mmo1QmtCNkZ6THpkY191cjlaVlZWVFRmT0hUdw?oc=5",
    "source": "전자신문",
    "published": "2026-12-28T14:21+09:00",
-   "tags": []
-  },
-  {
-   "title": "준비는 꼼꼼하게,문턱은 낮게, 부담은 가볍게... 내년 청년농 지원 확 바뀐다",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sZzQ3U0NnUEdtd3pTSGdfNl92WXMwX0JGczlvNFk4WTA4bTRDRjBIWm1PQV91Rjdnd0djNW93UVJScWJRdFI1MUVXRVUxSFVyR3RSZ3A3bk1zRWhZR3ZJRmx3?oc=5",
-   "source": "서울Pn",
-   "published": "2026-12-28T14:09+09:00",
    "tags": []
   },
   {
@@ -683,32 +710,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPREE5UURqb0lPWGljYXFaX2NjeEcxRXpEVzZYYW40ZjFHdXU4SmZHeHVqNFVwbmNFWW1kb01laGR6SWpmUUdZMzk2WU1heGJqSzVGR0RhUVd0S0p0?oc=5",
    "source": "뉴스핌",
    "published": "2026-12-24T13:22+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "퍼시스그룹, 자립준비청년 홀로서기 지원 공로로 서울시장 표창",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBaHFTZDJ0X24wNUNNdVNZWUlqUlR0TFZsR3JEM0F4Y0hiblFYbkpLaGdDZHJMY09RMG9wTDcyM3VPUXN1RW5mblVMQ0FyaDJ4Z0tPQ2s3SnVpU1R3bFo1dHY0UHg4UHFJanVj0gFvQVVfeXFMT3gyMXc1alRRTXZGaml5cDU0UzJRcTc2T05kMTN0VjlFUHhrRlJtZkZ0U19LWmtSQzRSNC1pczBIdlpueEFGVGtLNzV1ZTNXNXp6RjQ2U2VVUjlVbHFBWnk5UmJWUWoyQ3Z3bEQ2VXpz?oc=5",
-   "source": "연합투데이",
-   "published": "2026-12-24T12:01+09:00",
-   "tags": []
-  },
-  {
-   "title": "인하대, 외국인 유학생 장학금 대폭 확대…일우재단 3년간 8억8000만원 쾌척",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fSF8tM2N3enJOMWFJTjRtVDN0Ny1CaktTeHlrUW1LUVpsVjFGOVFGQ1RqZTJJdTZFamlGSXZLNEpMLVpzY1BobVZiS0lDVG9pTVlJd1FxYUdwZw?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "2026-12-24T11:52+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "숭실대학교, ‘동작장학재단 장학기금 출연식’ 개최",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OT1ZnRlVkMktvNUtLVllmVDJnbkQtMzBwLWhYUUdjQi1QRngzdUhDT0VtZDZhX3VrekpZT2NOMEF1RnFBQkJUZVoxdC1WMjY4?oc=5",
-   "source": "뉴스미터",
-   "published": "2026-12-24T11:43+09:00",
    "tags": [
     "장학금"
    ]
