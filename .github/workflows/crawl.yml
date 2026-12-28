@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -61,6 +63,3 @@ jobs:
         run: |
           echo "::error::제주대 서버가 GitHub Actions 접속을 거부했습니다. 공지가 갱신되지 않았습니다. 잠시 후 다시 실행하거나 PC 에서 update.bat 를 실행하세요."
           exit 1
-- uses: actions/checkout@v4
-  with:
-    ref: ${{ github.ref_name }}
