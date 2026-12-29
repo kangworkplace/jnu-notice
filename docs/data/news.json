@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:25:20+09:00",
+ "updated_at": "2026-12-30T02:30:25+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,40 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "청년 자영업자 출산 부담 덜어준다…전주시, 최대 90만원 지원",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxT09RV281VVdhdTd4T0dnMEF6cTdhNDZiRkJnQndpU0gyWkFyNmRMYVZacS1KNlNHaVczckc4d2o0aWRLc2lqcmY2OHd1UzN5QjVtZVd3NFkwOWUySUNsX21oWUVyYnh0OWI00gFvQVVfeXFMT2szUjJVdVVPa1BweTdWcU02and2WHpEQWNvWjg3NDRuZjYtQ0pLTDlITVZoZFNwVDhJOE9peDR4Q0J6djB0T0pWbzV1ak5oSHYtbGNwb21Wd2k4VW5vT1hzRWRoa0I2cEdNeWpmSzFF?oc=5",
+   "source": "한스경제",
+   "published": "2026-12-29T21:17+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "직업 교육 및 대학 프로그램에 참여하는 학생 중 50.7%는 5개 전공 분야에 속하며, 많은 프로그램에서 수업료 면제 혜택을 제공합니다.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlFrVGp0azR6YlprN1d1dTBQcmJWOTVHcGpGWFFKN0NkMEc5N3pTdWNaVVZIc2Q5V0tka290N1FZUmNzSkQ2XzdxSWYwZ2RSM0FaNlJ1SExuNkt3TldXMjI4eGZiMUVWTVVXenpfdTVCNmFDT1J3QXBNWm9hdlpyd084eGo3d3NITFFqbkN6alI4ekxPNFVfSVVqa1JmY1hhb3hxQ3RVaXktZlM1?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-29T20:19+09:00",
+   "tags": []
+  },
+  {
+   "title": "청년 예비농업인 1150명 선발...최대 8개월 현장실습 지원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xc2Y0bU1yMmNXcDJqQjVZN3d4dlhwemx6ZG5LR0dHT1U1aE4yQm45NFp1U05ZUlpVQ3FYMG10SHB5bEFMdmhsMTBaZ2J3UEJGUU4zT0haMEZwSVlhcmNHZFNjM3JzUDVnMTZ0Vg?oc=5",
+   "source": "한국농어민신문",
+   "published": "2026-12-29T19:09+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "청년 AI 인재 뽑으면 월 235만 원 지원… 직원 11명이면 2명까지 신청",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRlJ0NGJ0bVc3a3RpOU5PUS1YYUhOeUlIQ1ZPQXQ4bGRWTDNfXzRUWVowOXdIVko3YUhVMjRjQmFfYkpLd1RKcUtndXBhLUYwT2FrNUVONDVfSEJOU3JyeQ?oc=5",
+   "source": "한국글로벌뉴스",
+   "published": "2026-12-29T18:43+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
   {
    "title": "예비 대학생·학부모 필독! 2027 1학기 국가장학금 신청 가이드 & 12월 31일 23시 30분 연말정산 마감 체크",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCTHFNMC0zNllIYWpwSzJxbmJDVW51Q0RyYlZIR0xYMk9rQ18tRzZuWHJ6RkF1MU1nWVpGNlpORWIxQkdJWW92TDhWYXRwSkRXSm5Ta3Z3?oc=5",
@@ -41,6 +75,15 @@
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XSXhKLUY4QlQxLXlaSWdKVnFkZnBmV3ZKMnBGalFuN254blgyT1ZxbUtRMUw0amktWkJ3SldkeUFuUQ?oc=5",
    "source": "전북금강일보",
    "published": "2026-12-29T16:14+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "청년농 부부 정착지원금 각각 월 110만원, 3년 최대 7200만원…후계농 대출은 합쳐서 10억",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12SEtLVjBWVDhET0hFUkpXWW44QmNtZkRfc3B0M1dxc0x4dm53aGduc3dHNlc1VTJvN21tQWc4alo1SVJPczlTNVc5bEN3VDZKekU2cWR0VFc3NWFHTlNnMEl3ZzRVY1BmU21rcGM0bzdGUDA?oc=5",
+   "source": "경제시그널",
+   "published": "2026-12-29T16:00+09:00",
    "tags": [
     "지원금"
    ]
@@ -195,6 +238,13 @@
    "tags": [
     "장학금"
    ]
+  },
+  {
+   "title": "청년농 지원 문턱 낮아진다… 부모 농장 임차해도 지원 가능",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qOE9XWEZmOGljWVF2Sk5tcGFlLUl2SDk3WkVlRWlrelRvQWhnclFUWE9TMkNlOWxwc0xZNWhpUkxWNENja0s1b1N2c25CeHdBQVNGdXgtY0QyLUkzWG5BOEJSSmJjNTJj0gFsQVVfeXFMTU1xZURQNXZYR3Z6T2JGczgzbDNiN25zbHJ0aXVXTmlOYm8zZ1AyU3poazE4cEFDYndqcUtrcWJUaUxnTnp0YlVSWkhJOG5yVHBqaWVBdWNCWmthT0NNOXg0R3BoZHM5d21jQWM4?oc=5",
+   "source": "한돈뉴스",
+   "published": "2026-12-29T05:41+09:00",
+   "tags": []
   },
   {
    "title": "농식품부, 준비는 꼼꼼하게,문턱은 낮게, 부담은 가볍게... \"내년 청년농 지원 확 바뀐다\"",
@@ -646,57 +696,6 @@
    "published": "2026-12-28T11:52+09:00",
    "tags": [
     "할인"
-   ]
-  },
-  {
-   "title": "김해시 청년도전지원사업, 청년 130명 중 127명 수료·16명 취업",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jNmtvVldkQ3ZjS2N2YlJKanFaakJzVVBWdFJja0p0cllramdMd180X3VDSDRPV0FsZWJZODJMY0hxM1lOb1hyQW1hdWw4RWlp?oc=5",
-   "source": "뉴스미터",
-   "published": "2026-12-28T10:28+09:00",
-   "tags": []
-  },
-  {
-   "title": "대학생 첫경력 프로젝트 월 230만 원 안팎…신청 대상·방법은?",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42czNCZzN5Nl9wMkFDN2tuaEhGU04wWURCZGVTR2FDTTQwM0NSaHBhNkVoNEFEN3pnRDFxUjAyUzExd1hpcm5LSkNSdkxFNjRaZGxHRWxZWFNRVkVTc09WdzdTamZSSUHSAWtBVV95cUxNMWVWNXluUndwLXlRc2FFUFB3cjBnaHpYNW94US1XalROT0pkeHVRaFhDR08yVjBhaTRFYm5fOTdtQlh0U0tWUFZTWXZFc0xtSDNtNkVJdFNmS2lqRHZUNVBDWWJsNldweEZrdw?oc=5",
-   "source": "창원특례신문",
-   "published": "2026-12-28T06:25+09:00",
-   "tags": []
-  },
-  {
-   "title": "경기도, 2027년 청년·복지·교통 지원 확대…로컬푸드 할인도 추진",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LU0JlbUNwcUdQeFJqVHRZdEg0UkppLTRlcjlTOFRMNGpsalVMR21QOUpWTVBkU0xOMlppazQtUXdNempBNFlvSDg5dW1YU3Q4Q3NVOVR5WkprS0M4dXo2V0l5Zw?oc=5",
-   "source": "뉴시니어",
-   "published": "2026-12-27T21:21+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "2027년 새롭게 확대되는 ‘청년문화패스’, 대상·분야부터 신청 방법까지 한눈에! 📑 : 네이버 블로그",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGEwZGc5MDlWRFhiUU9KeXN0TW9IX3lxZWJNa0RCVGkwVDRIU0JsVklMVXpvS1RyRzh3SzdIemdzX2RVanJMM3l3azF5QVhuX0ZIelZKekVmMnFLX0NMWEs0NVhIbWZEc2RTcUQzSjR1WnhOUDZpcXNPNmxuczkwc3d6ekE0MTFQWkxVQXpySkw?oc=5",
-   "source": "Naver Blog",
-   "published": "2026-12-27T20:00+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "구미시장학교육재단, 장학금 5억5900만원 지원…역대 최대 규모",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45dVBMVHFWeUpQRU1zYmplcDVIOTU2aTFuMmtyYVBnbllvMTlESU92ZWFNTmh1Y1J2Q1FtZjhIalV1cURvY2s2dVJublFEelY0S0pEbEVHUHlVTk8yQVJZTkhoQ3VCcXlDSmtRNw?oc=5",
-   "source": "공뉴스",
-   "published": "2026-12-27T19:46+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "[한입신문 장학브리핑] 12월 다섯째 주 ⑤ 대학 기숙사와 주거비 지원.. 경희대 국제 수시 합격자 31일부터 신청, 장학금은 29일부터",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51SzJiSnkxc1VwdDlHazJ3ZnYwZXQ4aFhEMW40SzhZWWMxZ2VpeG9WVUNTRXZkaUhibHEwTldRWHl3X1Z2OG42VnFuVWxraTdkWXo4UjJkXzRFcHNmLTNnNUQ2cWNPaHlfcmc?oc=5",
-   "source": "한입신문",
-   "published": "2026-12-27T19:12+09:00",
-   "tags": [
-    "장학금"
    ]
   }
  ]
