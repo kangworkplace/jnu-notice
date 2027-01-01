@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T19:55:19+09:00",
+ "updated_at": "2027-01-02T03:49:38+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,13 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "[신년사] 육동한 춘천시장, 청년 첫 일자리·창업 지원 약속",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBINTF1NnE0XzJsQlU2akpyVkUxRVRXNGd0Wl9CWENuTGtqcGVOUjRVZ1BjSXMzWEJ6ZzAzN0dKREwwU2xwR2trUTRKR0NyOW9Ka3hHNHR5Tkh5VVMtclRIQXZtZkpuck1uaGNR?oc=5",
+   "source": "CNB뉴스",
+   "published": "2027-01-01T20:07+09:00",
+   "tags": []
+  },
   {
    "title": "[청년] 2027년 청년문화패스 34세까지 확대…최대 15만원, 언제 신청하나",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fLXdpTDh4WmJkWlJnbTlSR0hoYnFEMVlleDh1ZUJMb1F2d3NYajNkdUFmR05UTFNJNFh1Vk92XzE2S081MGVxSVlnX0dyVjJmczdZdWc1M0RPaXlpbmZ4WV9wUXoxRmM0VXRuZllxcw?oc=5",
@@ -74,6 +81,15 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0WDZoMkdnX3NIZ1YxVmtKemE5VnJjZk9PMTVIdldyNFZwZEVfV2d4aUZEaVBZaWZIX1JwN3d1cUh3TzdhaS1lV0RmRV9QS2s3ZGpfZUpzVVE4LVRpdTh2a1ZjRFJWOV8xUEHSAW9BVV95cUxQR1NXanA1UkpDM2EySjNQNVRzbU12OTdKNGt6OWU3Ujl2TmZERTlYNS16enpXWVFuVVk5VWthVGJwcXhHellCNWNCdW5WNW1ab1ZfWmM0amFnQXlhUzlic3FLN01Ea1FydTYyc3pRUWc?oc=5",
    "source": "머니투데이",
    "published": "2027-01-01T12:00+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "정규직 전환 지원금, 1월 1일부터 30인 이상 기업도…청년 1명당 월 최대 60만 원",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96VllUOVNtbjJJRVNlVy12Nk1rdUo3RnhSenE4QVZnLUE1ckxBRFpZa1ZLMTF3OW1ReDRlV3F5WS1iYnpSMDI0SXdzd3h4QQ?oc=5",
+   "source": "한국IT산업뉴스",
+   "published": "2027-01-01T09:16+09:00",
    "tags": [
     "지원금"
    ]
@@ -679,22 +695,6 @@
    "source": "자유방송",
    "published": "2026-12-29T02:35+09:00",
    "tags": []
-  },
-  {
-   "title": "농식품부, ‘2027년 청년농 지원정책 개편방안’ 확정",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2cklYNHF4YVB6aE5wUFZpbTRVUkk3Z2Vna0QtcFQ0NEF0ekY1a3JpSkl0enQ0UXBfMFJrZzlFbGRtNXpGVzRBaWV1NTlBUUl0NUlqdGpDcEpvLXM1WlRNaHhndlRzaUs3YkhOOFFEMA?oc=5",
-   "source": "연천뉴스",
-   "published": "2026-12-28T23:57+09:00",
-   "tags": []
-  },
-  {
-   "title": "농식품부, 내년 청년농 지원 개편…예비농업인 1,150명 첫 선발",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lcDk3bE9TQkRlc2d3ZDNfYVViZUhWd1NsWHVrb25oZ05PcUt5YlEzZFhVOUpPZ1J4QlFqMnJsWWVDMHlNME41THoxOHBNeHZ6WlBlT0tRRGFaQmVrdGtIcnNEWHpKVXE4c1czS2duQQ?oc=5",
-   "source": "프리진뉴스",
-   "published": "2026-12-28T23:41+09:00",
-   "tags": [
-    "모집"
-   ]
   }
  ]
 }
